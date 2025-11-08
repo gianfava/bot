@@ -23,9 +23,8 @@ const KNOWNLEDGE_FOLDER = path.join(__dirname, "knowledge");
 
 // Números autorizados
 const numerosAutorizados = [
-  "5516992009026",
-  "5516981977951",
-  "204706848743514",
+  "5516992009000",// Seu número
+  "204706848743514",    // Outro número
 ];
 
 console.log("Bot com LMStudio iniciando....");
